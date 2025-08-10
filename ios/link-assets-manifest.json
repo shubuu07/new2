@@ -1,0 +1,45 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/Lexend-Bold.ttf",
+      "sha1": "552e579b53beb3844ad46c2072b3664bf0d6d31f"
+    },
+    {
+      "path": "src/assets/fonts/Lexend-ExtraBold.ttf",
+      "sha1": "8b2620e88b515cbba2088a18df56675256151115"
+    },
+    {
+      "path": "src/assets/fonts/Lexend-Medium.ttf",
+      "sha1": "6e6d8dee6c43ab50b884d83f65a6e9746bb7e04c"
+    },
+    {
+      "path": "src/assets/fonts/Lexend-Regular.ttf",
+      "sha1": "be6350333a8b6bafa17c3da3490102d9d1637561"
+    },
+    {
+      "path": "src/assets/fonts/Lexend-SemiBold.ttf",
+      "sha1": "3dab90309d368963e179aa32447b42181833844a"
+    },
+    {
+      "path": "src/assets/fonts/PFBagueSansPro-Black.ttf",
+      "sha1": "352b630fda6f1f16220cb678f91bdcbbbf41b2c6"
+    },
+    {
+      "path": "src/assets/fonts/PFBagueSansPro-BlackItalic.ttf",
+      "sha1": "deb65a00a2cd088793d425c059d44048b38a266a"
+    },
+    {
+      "path": "src/assets/fonts/PFBagueSansPro-Bold.ttf",
+      "sha1": "51f6edf11652d5654291f346d7455ec6e6bf392f"
+    },
+    {
+      "path": "src/assets/fonts/PFBagueSansPro-Medium.ttf",
+      "sha1": "26fd30a14e0efa99cb910c1042bce2eedd0eea4a"
+    },
+    {
+      "path": "src/assets/fonts/Pacifico-Regular.ttf",
+      "sha1": "baca1fca7fe74b61cb33aa0da48ec1a3a77bcf49"
+    }
+  ]
+}

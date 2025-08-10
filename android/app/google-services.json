@@ -1,0 +1,105 @@
+{
+    "project_info": {
+        "project_number": "431507810489",
+        "project_id": "instasmartbazaar",
+        "storage_bucket": "instasmartbazaar.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:431507810489:android:5dee5258fd32a57f2bd368",
+                "android_client_info": {
+                    "package_name": "com.instadelivery"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyBFN2iiRd_AtmRKX6leb2rJ-QNs8H-egZg"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        },
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:431507810489:android:9c61a56e22aeabe52bd368",
+                "android_client_info": {
+                    "package_name": "com.instasmartbazaar"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyBFN2iiRd_AtmRKX6leb2rJ-QNs8H-egZg"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        },
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:431507810489:android:565e1412ffdda95d2bd368",
+                "android_client_info": {
+                    "package_name": "com.maxbazaar"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyBFN2iiRd_AtmRKX6leb2rJ-QNs8H-egZg"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        },
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:431507810489:android:fd942db2e053d42d2bd368",
+                "android_client_info": {
+                    "package_name": "com.maxpartner"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyBFN2iiRd_AtmRKX6leb2rJ-QNs8H-egZg"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        },
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:431507810489:android:23c71a32e77e6e6d2bd368",
+                "android_client_info": {
+                    "package_name": "com.maxpartnerapp"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyBFN2iiRd_AtmRKX6leb2rJ-QNs8H-egZg"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}
